@@ -1,13 +1,13 @@
 {
   "username": "msk-ono",
-  "updated_at": "2026-12-13T21:53:19Z",
+  "updated_at": "2026-12-14T14:25:52Z",
   "period": {
-    "from": "2026-11-13T21:53:19Z",
-    "to": "2026-12-13T21:53:19Z"
+    "from": "2026-11-14T14:25:52Z",
+    "to": "2026-12-14T14:25:52Z"
   },
   "counts": {
     "commits": 5,
-    "prs": 3,
+    "prs": 2,
     "reviews": 0
   },
   "activity": [
