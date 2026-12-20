@@ -1,23 +1,14 @@
 {
   "username": "msk-ono",
-  "updated_at": "2026-12-20T05:15:08Z",
+  "updated_at": "2026-12-20T12:33:49Z",
   "period": {
-    "from": "2026-11-20T05:15:08Z",
-    "to": "2026-12-20T05:15:08Z"
+    "from": "2026-11-20T12:33:49Z",
+    "to": "2026-12-20T12:33:49Z"
   },
   "counts": {
     "commits": 1,
     "prs": 1,
     "reviews": 0
   },
-  "activity": [
-    {
-      "date": "2026-11-20T06:09:13Z",
-      "kind": "Pushed",
-      "repo": "msk-ono/qubex",
-      "title": "fix(contrib): align F0G1 preparation channels before final readout",
-      "detail": "calibrate-f0g1-pulse",
-      "url": "https://github.com/msk-ono/qubex/commit/9f94f6b8471c3670598cad09c9c703ef75ed21ab"
-    }
-  ]
+  "activity": []
 }

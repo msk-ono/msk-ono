@@ -21,9 +21,9 @@ Mathematics · GPU Computing · Optimization · Quantum Computing
 
 **Recent activity**
 
-- `Nov 20` **Pushed** [fix\(contrib\): align F0G1 preparation channels before final readout](https://github.com/msk-ono/qubex/commit/9f94f6b8471c3670598cad09c9c703ef75ed21ab) — msk\-ono/qubex · calibrate\-f0g1\-pulse
+No recent public activity in the available event feed.
 
-<sub>Public activity · Last 30 days · Updated 2026-12-20 05:15 UTC</sub>
+<sub>Public activity · Last 30 days · Updated 2026-12-20 12:33 UTC</sub>
 
 <sub>[About these counts](https://docs.github.com/en/account-and-profile/reference/profile-contributions-reference)</sub>
 <!-- ACTIVITY:END -->
